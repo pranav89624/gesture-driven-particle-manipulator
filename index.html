@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gesture-Driven Particle Manipulator</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="particle-canvas"></canvas>
+      <canvas id="hand-overlay"></canvas>
+      <section class="hud">
+        <h1>Gesture-Driven Particle Manipulator</h1>
+        <p class="status" id="status-text">Initializing camera…</p>
+        <div class="controls">
+          <label>
+            Interaction Mode
+            <select id="mode-select">
+              <option value="auto">Auto</option>
+              <option value="attract">Attract</option>
+              <option value="repel">Repel</option>
+              <option value="cluster">Cluster</option>
+              <option value="wave">Wave</option>
+              <option value="vortex">Vortex</option>
+            </select>
+          </label>
+          <label>
+            Particle Count
+            <input type="range" id="count-slider" min="100" max="1200" value="600" />
+          </label>
+          <label>
+            Trail Strength
+            <input type="range" id="trail-slider" min="0" max="0.95" step="0.05" value="0.65" />
+          </label>
+        </div>
+      </section>
+      <video id="input-video" autoplay playsinline muted></video>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
